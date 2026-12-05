@@ -1,7 +1,9 @@
 <div align="center">
     <img width="250" src="assets/images/ko.png" alt="Ko, a white female koi with an orange-red spot on her head">
     <h1>Ko</h1>
-    <p>Ko (湖, "lake") is a female koi (鯉) of the Kohaku (紅白, "red and white") variety.</p>
+    <p>Ko (湖, "lake") is a female koi (鯉). She is a Kohaku (紅白, "red and white"), the most traditional koi variety.</p>
+    <p>Ko has a single red spot on her head. That pattern has its own name: Tancho, after the red-crowned crane.</p>
+    <p>In a Chinese legend, the carp that climbs the waterfall of the Dragon Gate becomes a dragon, making the koi a symbol of perseverance and transformation.</p>
 </div>
 
 ## License
