@@ -1,7 +1,8 @@
 <div align="center">
     <img width="250" src="assets/images/koji-logo.png" alt="The Koji logo: a wooden masu box filled with koji rice">
     <h1>Koji logo</h1>
-    <p>A masu (枡), the wooden box used to measure rice, filled with koji (麹), the rice that turns into sake, miso and soy sauce.</p>
+    <p>A masu (枡), a traditional wooden box used to measure rice, filled with koji (麹)</p>
+    <p>Koji is rice inoculated with the fungus Aspergillus oryzae. It's used to make sake, miso, and soy sauce.</p>
 </div>
 
 ## License
